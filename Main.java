@@ -3,8 +3,8 @@ public class Main {
     public static void main(String[] args) {
 
         String url = "jdbc:mysql://localhost:3306/quiz_db";
-        String username = "root";
-        String password = "password"; // Change this
+        String username = "YOUR_MYSQL_USERNAME";
+        String password = "YOUR_MYSQL_PASSWORD"; 
 
         try (
                 Scanner sc = new Scanner(System.in);
